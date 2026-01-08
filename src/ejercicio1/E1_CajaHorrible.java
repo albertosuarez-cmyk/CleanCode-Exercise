@@ -86,9 +86,9 @@ public class E1_CajaHorrible {
 				System.out.println("LIN " + j + " -> " + nm[j] + " " + un[j] + " " + pr[j] + " " + (un[j] * pr[j])); // imprime
 																														// linea
 			}
-			System.out.println("SUB=" + Z);
-			System.out.println("D1=" + d1);
-			System.out.println("D2=" + d2);
+			System.out.println("SUBTOTAL=" + Z);
+			System.out.println("DESCUENTO 1=" + d1);
+			System.out.println("DESCUENTO 2=" + d2);
 			System.out.println("BI=" + bi);
 			System.out.println("IV=" + iv);
 			System.out.println("TT=" + tt);
